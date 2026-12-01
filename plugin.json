@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aws-emulator-first",
+  "version": "1.0.0",
+  "description": "Emulator-first AWS development: start AWS Emulator, write code against operations the emulator can verify, block real-account changes without approval, and hand off what must be validated in AWS.",
+  "author": { "name": "Guruprakash Subbarao" },
+  "keywords": [
+    "emulator", "aws emulator", "test locally", "local aws", "offline",
+    "without aws account", "local testing", "emulator-first"
+  ],
+  "license": "MIT-0"
+}
